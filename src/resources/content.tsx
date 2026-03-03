@@ -85,7 +85,7 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm Aditi Srivatava, a Frontend developer with 3.3 years of working experience specializing in
+      I'm Aditi Srivatava, a Frontend developer with 4 years of working experience specializing in
       React.js, Next.js,JavaScript/TypeScript, and modern web technologies.
       Expertise in building scalable SPAs, Redux state management,
       authentication flows, and component architecture with proven results in
